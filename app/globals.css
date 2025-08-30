@@ -1,0 +1,4 @@
+:root { --accent: #0ea5e9; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { background: #f6f8fa; padding: 0.15rem 0.35rem; border-radius: 6px; }
